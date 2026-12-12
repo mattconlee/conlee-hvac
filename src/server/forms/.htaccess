@@ -1,0 +1,5 @@
+# Only the form handler is reachable in this folder.
+Options -Indexes
+<FilesMatch "^(?!submit\.php$).*">
+  Require all denied
+</FilesMatch>
